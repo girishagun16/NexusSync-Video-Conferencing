@@ -1,0 +1,10 @@
+{
+  "name": "NexusSync - Encrypted Video Conferencing & Collaboration Hub",
+  "description": "Real-time encrypted multi-user video conferencing, screen sharing, collaborative whiteboard, and secure file sharing with WebRTC and data encryption.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
